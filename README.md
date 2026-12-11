@@ -4,9 +4,10 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/Hana7799/makefun-session-expired-20261210/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/Hana7799/makefun-session-expired-20261210/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-The session-expired notice, rewritten to hurt: forty minutes into the form,
-it kept every question and securely deleted your answers. The program writes
-that single 111-character line to `/output/entry.txt`.
+The session-expired notice, rewritten to hurt (v2): forty minutes in,
+your progress was saved as a percentage — 98%, permanently — and
+nothing else. The program writes that single 114-character line to
+`/output/entry.txt`.
 
 ## Run it
 
